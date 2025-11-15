@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Content Update
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Content Update
+  m_GUID: 5e0f797c8c746de4aaf1751d047850c4
+  m_SerializeEntries:
+  - m_GUID: 2288325eef263734bbc8da9c3aaddca1
+    m_Address: PreHat 1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c860d6ff557ff4439ab15ef794574ac
+    m_Address: PreHat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - add1
+    - add2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56f7ff684c983b347b417262fc75a8f3
+    m_Address: PreHat 2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f6d59a6e14814e4d925f2ae494f2bac
+    m_Address: Good
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ead1d8a9ad47054b9d269b3cd48c5af
+    m_Address: Assets/Prefab/PreHat 4.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3216f766fd11b9459e9576c78ab89d7
+    m_Address: PreHat 3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 070a27b71f9e2c3449e86ddc26f6b4a1, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 688b2e5536d42c8449923ea2c83bb8fb, type: 2}
+    - {fileID: 11400000, guid: c612e17af79c8f84abe5b0932eeadf2a, type: 2}
